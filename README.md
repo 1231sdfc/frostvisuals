@@ -25,7 +25,7 @@
 
 ## ✨ Why FrostVisuals?
 
-- **100% Open Source & Client-Side Visuals** — pure visual enhancements, 3D cosmetics, HUD widgets, and FPS optimization. Inspect every class or compile your own `.jar` straight from source.
+- **100% Open Source & Client-Side Visuals (GPL-3.0)** — pure visual enhancements, 3D cosmetics, HUD widgets, and FPS optimization. Inspect every class, fork it, or compile your own `.jar` — any distributed fork/modification must remain open source under **GNU GPL-3.0**.
 - **CIS-Standard Target ESP (`v4.0.2`)** — unified velvety Gaussian plasma renderer across all 11 modes (`glow.png` + `wisp` cores), native 512×512 PNG reticles (`Square`, `Marker`, `Quad`) rendered **on top of the target model** when visible, with hurt flash and hit spin pulse.
 - **Two ClickGUI Layouts & 4 HUD Themes** — switch live between **Liquid Frost** and **Sidebar Grid**, style all 22 HUD widgets in **Glass**, **Glossy**, **Hard**, or **Maximalism**, and customize **2-color animated gradients** (`Static`, `Wave`, `Breathing`, `Rainbow`).
 - **Built-in FPS Optimizer** — presets (`Balanced`, `PvP`, `Max FPS`, `Ultra`), particle/clutter/block-entity/label/distant-armor culling, and Auto Low-FPS Guard.
@@ -208,5 +208,5 @@ Output JARs will be generated in `build/libs/`:
 ---
 
 <div align="center">
-Made with ❄️ for the Minecraft PvP community · Licensed under <a href="LICENSE">MIT</a>
+Made with ❄️ for the Minecraft PvP community · Licensed under <a href="LICENSE">GNU GPL-3.0</a> (Forks &amp; modified versions must stay open source)
 </div>

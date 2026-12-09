@@ -8,7 +8,7 @@
     "FrostVisuals"
   ],
   "contact": {},
-  "license": "MIT",
+  "license": "GPL-3.0",
   "environment": "client",
   "accessWidener": "frostvisuals.accesswidener",
   "entrypoints": {
