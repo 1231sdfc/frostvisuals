@@ -2,7 +2,8 @@
 
 # ❄️ FrostVisuals
 
-**Liquid Frost PvP visuals, 3D cosmetics, adaptive HUD overlays & ClickGUI for Minecraft Fabric 1.21.11**
+**Liquid Frost PvP visuals, 3D cosmetics, adaptive HUD overlays & ClickGUI for Minecraft Fabric 1.21.11**  
+<sub>СНГ PvP-визуалы, 3D-косметика, HUD-виджеты и Liquid Frost ClickGUI для Minecraft Fabric 1.21.11</sub>
 
 [![Release](https://img.shields.io/github/v/release/1231sdfc/frostvisuals?style=for-the-badge&color=64B5F6&label=Release)](https://github.com/1231sdfc/frostvisuals/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/1231sdfc/frostvisuals/total?style=for-the-badge&color=4DD0E1&label=Downloads)](https://github.com/1231sdfc/frostvisuals/releases)
@@ -11,9 +12,14 @@
 [![Java](https://img.shields.io/badge/Java-21%2B-ED8B00?style=for-the-badge)](https://adoptium.net/)
 [![License](https://img.shields.io/github/license/1231sdfc/frostvisuals?style=for-the-badge&color=9575CD)](LICENSE)
 
-**[⬇️ Download Latest JAR](https://github.com/1231sdfc/frostvisuals/releases/latest)** · **[🇷🇺 Документация на русском](README.ru.md)** · **[🐛 Report a Bug](https://github.com/1231sdfc/frostvisuals/issues/new?template=bug_report.md)**
+**[⬇️ Download Latest JAR / Скачать JAR](https://github.com/1231sdfc/frostvisuals/releases/latest)** · **[🇷🇺 Полное описание на русском](README.ru.md)** · **[🐛 Report a Bug](https://github.com/1231sdfc/frostvisuals/issues/new?template=bug_report.md)**
 
 </div>
+
+---
+
+> 🇷🇺 **Русское описание:** **FrostVisuals** — полностью открытый визуальный мод для **Minecraft Fabric 1.21.11**. Включает **Target ESP** по СНГ-стандарту (`Square`, `Ghosts`, `Marker`, `Quad` и ещё 7 режимов с единым плазменным рендером и прицелами поверх модели цели), **3D-косметику** (плащ с физикой ткани, крылья, нимб, круги прыжка, следы, частицы ударов), **22 HUD-виджета** в 4 стилях (`Glass`, `Glossy`, `Hard`, `Maximalism`), двухцветные градиенты темы, **Optimizer** для повышения FPS и встроенный **Media Player**.  
+> 👉 **[Читать подробную инструкцию, список всех 68 модулей и команд на русском →](README.ru.md)**
 
 ---
 
