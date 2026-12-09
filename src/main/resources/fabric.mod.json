@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "frostvisuals",
+  "version": "${version}",
+  "name": "FrostVisuals",
+  "description": "Liquid Frost PvP visuals, 3D cosmetics, HUD overlays, and ClickGUI for Minecraft Fabric 1.21.11.",
+  "authors": [
+    "FrostVisuals"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "accessWidener": "frostvisuals.accesswidener",
+  "entrypoints": {
+    "client": [
+      "dev.frostvisuals.FrostVisualsClient"
+    ]
+  },
+  "mixins": [
+    "frostvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
